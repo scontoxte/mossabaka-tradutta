@@ -1,0 +1,82 @@
+{
+  "category-7-question-1": {
+    "question": "Quante sono le preghiere obbligatorie nel giorno e nella notte?",
+    "options": [
+      "3 preghiere",
+      "5 preghiere",
+      "7 preghiere"
+    ]
+  },
+  "category-7-question-2": {
+    "question": "In quale notte fu resa obbligatoria la preghiera?",
+    "options": [
+      "La notte del Destino",
+      "La notte dell'Isra e del Mi'raj",
+      "La notte dell'Egira"
+    ]
+  },
+  "category-7-question-3": {
+    "question": "Qual è la preghiera centrale?",
+    "options": [
+      "La preghiera di Zuhr",
+      "La preghiera di Asr",
+      "La preghiera di Fajr"
+    ]
+  },
+  "category-7-question-4": {
+    "question": "Quanti sono gli arti coinvolti nella prosternazione (sujud)?",
+    "options": [
+      "5",
+      "7",
+      "8"
+    ]
+  },
+  "category-7-question-5": {
+    "question": "Qual è la prima cosa di cui il servo sarà interrogato nel Giorno della Resurrezione?",
+    "options": [
+      "Il digiuno",
+      "La preghiera (salat)",
+      "La zakat"
+    ]
+  },
+  "category-7-question-6": {
+    "question": "Cosa si dice nell'inchino (ruku') e nella prosternazione (sujud)?",
+    "options": [
+      "«Gloria al mio Signore l'Immenso» nell'inchino, e «Gloria al mio Signore l'Altissimo» nella prosternazione",
+      "Solo «Allah è il più grande» in entrambi",
+      "«Gloria al mio Signore l'Altissimo» nell'inchino, e «Gloria al mio Signore l'Immenso» nella prosternazione"
+    ]
+  },
+  "category-7-question-7": {
+    "question": "Qual è il merito della preghiera in congregazione rispetto a quella solitaria?",
+    "options": [
+      "7 gradi",
+      "27 gradi",
+      "10 gradi"
+    ]
+  },
+  "category-7-question-8": {
+    "question": "Qual è il merito della preghiera nella Moschea Sacra, nella Moschea del Profeta e nella Moschea al-Aqsa?",
+    "options": [
+      "100.000, 1.000 e 500 preghiere",
+      "1.000, 100 e 50 preghiere",
+      "Sono uguali quanto a ricompensa"
+    ]
+  },
+  "category-7-question-9": {
+    "question": "Qual è la preghiera che non prevede né inchino né prosternazione?",
+    "options": [
+      "La preghiera dell'eclissi",
+      "La preghiera funebre",
+      "La preghiera per la pioggia"
+    ]
+  },
+  "category-7-question-10": {
+    "question": "Qual è il numero minimo di rak'a nella preghiera del Witr?",
+    "options": [
+      "1 rak'a",
+      "3 rak'a",
+      "5 rak'a"
+    ]
+  }
+}

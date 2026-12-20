@@ -1,0 +1,66 @@
+{
+  "category-6-question-1": {
+    "question": "Quanti tipi di purezza rituale (taharah) esistono?",
+    "options": [
+      "Due tipi: materiale e spirituale",
+      "Tre tipi",
+      "Un solo tipo"
+    ]
+  },
+  "category-6-question-2": {
+    "question": "Con che cosa si ottiene la purezza rituale?",
+    "options": [
+      "Con acqua pura o con il tayammum in mancanza d'acqua",
+      "Con qualsiasi liquido",
+      "Solo con il profumo"
+    ]
+  },
+  "category-6-question-3": {
+    "question": "È valido il ghusl (bagno rituale) con l'acqua di mare?",
+    "options": [
+      "No, non è valido perché è salata",
+      "Sì: la sua acqua è purificante e ciò che vi muore è lecito",
+      "È soltanto riprovevole (makruh)"
+    ]
+  },
+  "category-6-question-4": {
+    "question": "Sono validi il ghusl o l'abluzione (wudu) senza l'intenzione?",
+    "options": [
+      "Sì, sono validi",
+      "No, è necessaria l'intenzione",
+      "Sono validi solo d'estate"
+    ]
+  },
+  "category-6-question-5": {
+    "question": "Qual è il giudizio su chi lascia una zona delle membra dell'abluzione (wudu) che l'acqua non ha raggiunto?",
+    "options": [
+      "La sua abluzione è valida",
+      "La sua abluzione non è valida",
+      "Ripete soltanto la preghiera"
+    ]
+  },
+  "category-6-question-6": {
+    "question": "Quante volte si passa la mano bagnata sulla testa durante l'abluzione (wudu)?",
+    "options": [
+      "Una volta",
+      "Tre volte",
+      "Due volte"
+    ]
+  },
+  "category-6-question-7": {
+    "question": "Quanto dura il masah sui calzini di cuoio per chi risiede e per il viaggiatore?",
+    "options": [
+      "Un giorno e una notte per chi risiede, e tre giorni per il viaggiatore",
+      "Tre giorni per chi risiede, e una settimana per il viaggiatore",
+      "Due giorni per tutti"
+    ]
+  },
+  "category-6-question-8": {
+    "question": "Con che cosa è valido il tayammum?",
+    "options": [
+      "Con terra, pietra e sabbia",
+      "Solo con il legno",
+      "Con la carta"
+    ]
+  }
+}

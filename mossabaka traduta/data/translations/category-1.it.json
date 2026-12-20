@@ -1,0 +1,266 @@
+{
+  "category-1-question-1": {
+    "question": "Chi è il tuo Signore?",
+    "options": [
+      "Il mio Signore è Allah",
+      "Il mio Signore è Jibril (Gabriele)",
+      "Il mio Signore è Adamo"
+    ]
+  },
+  "category-1-question-2": {
+    "question": "Chi ha creato i cieli e la terra?",
+    "options": [
+      "Gli angeli",
+      "Allah l'Altissimo",
+      "La natura"
+    ]
+  },
+  "category-1-question-3": {
+    "question": "Chi ci ha creati, ci fa morire e ci dà il sostentamento?",
+    "options": [
+      "Allah solo, che non ha associati",
+      "I profeti e i messaggeri",
+      "I nobili angeli"
+    ]
+  },
+  "category-1-question-4": {
+    "question": "Allah dorme?",
+    "options": [
+      "Sì, dorme di notte",
+      "No, non Lo coglie né sonnolenza né sonno",
+      "A volte dorme"
+    ]
+  },
+  "category-1-question-5": {
+    "question": "Qual è il significato di «Non c'è divinità all'infuori di Allah»?",
+    "options": [
+      "Non c'è creatore all'infuori dell'uomo",
+      "Nessuno merita l'adorazione all'infuori di Allah",
+      "Non c'è profeta all'infuori di Muhammad"
+    ]
+  },
+  "category-1-question-6": {
+    "question": "Qual è la nostra religione?",
+    "options": [
+      "La nostra religione è l'Islam",
+      "La nostra religione è l'ebraismo",
+      "La nostra religione è il cristianesimo"
+    ]
+  },
+  "category-1-question-7": {
+    "question": "Chi è il nostro Profeta?",
+    "options": [
+      "Mosè, pace su di lui",
+      "Gesù, pace su di lui",
+      "Il Profeta Muhammad, pace e benedizioni su di lui"
+    ]
+  },
+  "category-1-question-8": {
+    "question": "Dov'è Allah?",
+    "options": [
+      "Sopra il cielo",
+      "Solo sulla terra",
+      "Dentro la luna"
+    ]
+  },
+  "category-1-question-9": {
+    "question": "Quanti sono i cieli?",
+    "options": [
+      "5 cieli",
+      "7 cieli",
+      "9 cieli"
+    ]
+  },
+  "category-1-question-10": {
+    "question": "Quante sono le terre?",
+    "options": [
+      "3",
+      "5",
+      "7"
+    ]
+  },
+  "category-1-question-11": {
+    "question": "Dove risiede l'intenzione?",
+    "options": [
+      "Il cuore",
+      "La lingua",
+      "Le mani"
+    ]
+  },
+  "category-1-question-12": {
+    "question": "Quanti sono i pilastri della fede?",
+    "options": [
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "category-1-question-13": {
+    "question": "Quali sono i pilastri della fede?",
+    "options": [
+      "Le due testimonianze, la preghiera (salat), la zakat, il digiuno e il pellegrinaggio (hajj)",
+      "La fede in Allah, nei Suoi angeli, nei Suoi libri, nei Suoi messaggeri, nell'Ultimo Giorno e nel decreto divino, nel bene e nel male",
+      "L'Islam, la fede e l'ihsan"
+    ]
+  },
+  "category-1-question-14": {
+    "question": "Quanti sono i pilastri dell'Islam?",
+    "options": [
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "category-1-question-15": {
+    "question": "Quali sono i pilastri dell'Islam?",
+    "options": [
+      "Le due testimonianze, l'osservanza della preghiera (salat), il pagamento della zakat, il digiuno di Ramadan e il pellegrinaggio alla Casa",
+      "La fede in Allah, nei Suoi angeli, nei Suoi libri e nei Suoi messaggeri",
+      "Il monoteismo (tawhid), la purezza rituale e le buone maniere"
+    ]
+  },
+  "category-1-question-16": {
+    "question": "Quanti libri celesti sono menzionati nel file?",
+    "options": [
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  "category-1-question-17": {
+    "question": "Quali sono i nomi dei libri celesti?",
+    "options": [
+      "La Torà, il Vangelo, i Salmi, i fogli di Abramo, il Corano",
+      "Il Corano, Sahih al-Bukhari, Sahih Muslim",
+      "Solo la Torà e il Vangelo"
+    ]
+  },
+  "category-1-question-18": {
+    "question": "In quale cielo si trova la Casa Popolata?",
+    "options": [
+      "Il primo cielo",
+      "Il quarto cielo",
+      "Il settimo cielo"
+    ]
+  },
+  "category-1-question-19": {
+    "question": "Quali sono i tipi di associazione a Allah?",
+    "options": [
+      "Maggiore e minore, palese e nascosta",
+      "Solo grande e piccola",
+      "Solo verbale"
+    ]
+  },
+  "category-1-question-20": {
+    "question": "Che cos'è il monoteismo (tawhid)?",
+    "options": [
+      "La fede che Allah è uno, senza associati nella Sua essenza, nei Suoi attributi e nelle Sue azioni, e che Egli solo merita l'adorazione",
+      "Accontentarsi della preghiera (salat) senza gli altri pilastri",
+      "Conoscere solo i nomi dei profeti"
+    ]
+  },
+  "category-1-question-21": {
+    "question": "Quanti tipi di monoteismo (tawhid) ci sono?",
+    "options": [
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "category-1-question-22": {
+    "question": "Che cos'è il monoteismo della signoria?",
+    "options": [
+      "Riservare ad Allah l'adorazione",
+      "Credere che Allah è il Creatore, il Provveditore e Colui che governa",
+      "Credere nell'Ultimo Giorno"
+    ]
+  },
+  "category-1-question-23": {
+    "question": "Che cos'è il monoteismo della divinità?",
+    "options": [
+      "Riservare ad Allah l'adorazione",
+      "Credere negli angeli",
+      "Credere nei libri celesti"
+    ]
+  },
+  "category-1-question-24": {
+    "question": "Che cos'è il monoteismo dei nomi e degli attributi?",
+    "options": [
+      "Credere in ciò con cui Allah ha descritto Se stesso nel Suo Libro e nella Sunna del Suo Profeta, senza assimilazione",
+      "Assimilare gli attributi di Allah a quelli delle creature",
+      "Negare i nomi e gli attributi"
+    ]
+  },
+  "category-1-question-25": {
+    "question": "I credenti vedranno il loro Signore nel Giorno della Resurrezione?",
+    "options": [
+      "Non Lo vedranno mai",
+      "Sì, Lo vedranno con una visione reale",
+      "Lo vedranno solo in sogno"
+    ]
+  },
+  "category-1-question-26": {
+    "question": "Quale peccato Allah non perdona?",
+    "options": [
+      "La menzogna",
+      "La maldicenza",
+      "L'associazione a Allah"
+    ]
+  },
+  "category-1-question-27": {
+    "question": "Che cosa significa la fede?",
+    "options": [
+      "Il credere con il cuore, il dire con la lingua e l'agire con le membra",
+      "Solo il dire con la lingua",
+      "Agire senza intenzione"
+    ]
+  },
+  "category-1-question-28": {
+    "question": "Che cosa accresce la fede?",
+    "options": [
+      "La distrazione e lo svago",
+      "L'obbedienza ad Allah e il Suo ricordo",
+      "Le discussioni frequenti"
+    ]
+  },
+  "category-1-question-29": {
+    "question": "Che cosa diminuisce la fede?",
+    "options": [
+      "L'elemosina",
+      "Il ricordo di Allah e la richiesta di perdono",
+      "Le disobbedienze e i peccati"
+    ]
+  },
+  "category-1-question-30": {
+    "question": "Quanti sono i gradi della religione?",
+    "options": [
+      "2",
+      "3",
+      "5"
+    ]
+  },
+  "category-1-question-31": {
+    "question": "Quali sono i gradi della religione?",
+    "options": [
+      "L'Islam, la fede e l'ihsan",
+      "La preghiera (salat), la zakat e il digiuno",
+      "La purezza rituale, l'abluzione (wudu) e il bagno rituale"
+    ]
+  },
+  "category-1-question-32": {
+    "question": "Che cosa significa l'ihsan?",
+    "options": [
+      "Adorare Allah come se Lo vedessi, perché se tu non Lo vedi, Egli vede te",
+      "Eseguire solo la preghiera obbligatoria",
+      "Memorizzare tutto il Corano"
+    ]
+  },
+  "category-1-question-33": {
+    "question": "Qual è la saggezza dell'invio dei messaggeri?",
+    "options": [
+      "Raccogliere ricchezze dalle persone",
+      "Guidare le persone ad adorare Allah solo e stabilire su di loro la prova",
+      "Insegnare alle persone solo il commercio"
+    ]
+  }
+}

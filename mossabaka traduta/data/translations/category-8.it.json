@@ -1,0 +1,26 @@
+{
+  "category-8-question-1": {
+    "question": "Qual è la percentuale della zakat sul denaro contante?",
+    "options": [
+      "Un quarto della decima (2,5%)",
+      "La decima (10%)",
+      "Mezza decima (5%)"
+    ]
+  },
+  "category-8-question-2": {
+    "question": "Qual è la soglia minima (nisab) della zakat sull'oro?",
+    "options": [
+      "50 grammi",
+      "85 grammi",
+      "100 grammi"
+    ]
+  },
+  "category-8-question-3": {
+    "question": "Quante sono le categorie di aventi diritto alla zakat?",
+    "options": [
+      "Cinque",
+      "Sette",
+      "Otto"
+    ]
+  }
+}

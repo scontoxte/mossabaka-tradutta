@@ -1,0 +1,108 @@
+{
+  "generatedAt": "2026-12-19T18:08:32.742Z",
+  "passed": true,
+  "expected": {
+    "categories": 14,
+    "questions": 197
+  },
+  "actual": {
+    "categories": 14,
+    "questions": 197,
+    "answerKeyEntries": 197,
+    "correctAnswerDistribution": {
+      "first": 99,
+      "second": 85,
+      "third": 13
+    }
+  },
+  "checks": 2439,
+  "checksPassed": 2439,
+  "errors": [],
+  "warnings": [],
+  "perCategory": [
+    {
+      "id": 1,
+      "name": "العقيدة والتوحيد",
+      "questions": 33,
+      "answers": 33
+    },
+    {
+      "id": 2,
+      "name": "السيرة النبوية",
+      "questions": 41,
+      "answers": 41
+    },
+    {
+      "id": 3,
+      "name": "الأنبياء والرسل",
+      "questions": 42,
+      "answers": 42
+    },
+    {
+      "id": 4,
+      "name": "الصحابة والسلف الصالح",
+      "questions": 26,
+      "answers": 26
+    },
+    {
+      "id": 5,
+      "name": "القرآن الكريم وعلومه",
+      "questions": 16,
+      "answers": 16
+    },
+    {
+      "id": 6,
+      "name": "الطهارة والوضوء",
+      "questions": 8,
+      "answers": 8
+    },
+    {
+      "id": 7,
+      "name": "الصلاة",
+      "questions": 10,
+      "answers": 10
+    },
+    {
+      "id": 8,
+      "name": "الزكاة",
+      "questions": 3,
+      "answers": 3
+    },
+    {
+      "id": 9,
+      "name": "الصيام",
+      "questions": 4,
+      "answers": 4
+    },
+    {
+      "id": 10,
+      "name": "الحج",
+      "questions": 3,
+      "answers": 3
+    },
+    {
+      "id": 11,
+      "name": "الآداب الإسلامية والأخلاق",
+      "questions": 3,
+      "answers": 3
+    },
+    {
+      "id": 12,
+      "name": "الملائكة",
+      "questions": 3,
+      "answers": 3
+    },
+    {
+      "id": 13,
+      "name": "اليوم الآخر والجنة والنار",
+      "questions": 3,
+      "answers": 3
+    },
+    {
+      "id": 14,
+      "name": "الحديث الشريف",
+      "questions": 2,
+      "answers": 2
+    }
+  ]
+}

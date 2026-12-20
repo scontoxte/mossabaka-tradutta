@@ -1,0 +1,26 @@
+{
+  "category-10-question-1": {
+    "question": "In quale anno fu reso obbligatorio il pellegrinaggio (hajj)?",
+    "options": [
+      "Il nono anno dopo l'Egira",
+      "Il secondo anno dopo l'Egira",
+      "Il quinto anno dopo l'Egira"
+    ]
+  },
+  "category-10-question-2": {
+    "question": "Che cos'è il «giorno della Tarwiya»?",
+    "options": [
+      "L'ottavo giorno di Dhu al-Hijja",
+      "Il nono giorno di Dhu al-Hijja",
+      "Il decimo giorno di Dhu al-Hijja"
+    ]
+  },
+  "category-10-question-3": {
+    "question": "Quante volte il Profeta Muhammad, pace e benedizioni su di lui, compì il pellegrinaggio (hajj) e qual è il nome del suo pellegrinaggio?",
+    "options": [
+      "Due volte",
+      "Una volta sola (il pellegrinaggio dell'addio)",
+      "Tre volte"
+    ]
+  }
+}

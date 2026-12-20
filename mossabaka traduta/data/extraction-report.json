@@ -1,0 +1,108 @@
+{
+  "generatedAt": "2026-12-19T18:08:32.638Z",
+  "source": "data/source/quiz-source.html",
+  "sourceBytes": 92094,
+  "summary": {
+    "categories": 14,
+    "questions": 197,
+    "answerKeyEntries": 197,
+    "matchedQuestions": 197,
+    "unmatchedQuestions": 0,
+    "orphanAnswerEntries": 0,
+    "correctAnswerDistribution": {
+      "first": 99,
+      "second": 85,
+      "third": 13
+    }
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "العقيدة والتوحيد",
+      "questionCount": 33,
+      "answerCount": 33
+    },
+    {
+      "id": 2,
+      "name": "السيرة النبوية",
+      "questionCount": 41,
+      "answerCount": 41
+    },
+    {
+      "id": 3,
+      "name": "الأنبياء والرسل",
+      "questionCount": 42,
+      "answerCount": 42
+    },
+    {
+      "id": 4,
+      "name": "الصحابة والسلف الصالح",
+      "questionCount": 26,
+      "answerCount": 26
+    },
+    {
+      "id": 5,
+      "name": "القرآن الكريم وعلومه",
+      "questionCount": 16,
+      "answerCount": 16
+    },
+    {
+      "id": 6,
+      "name": "الطهارة والوضوء",
+      "questionCount": 8,
+      "answerCount": 8
+    },
+    {
+      "id": 7,
+      "name": "الصلاة",
+      "questionCount": 10,
+      "answerCount": 10
+    },
+    {
+      "id": 8,
+      "name": "الزكاة",
+      "questionCount": 3,
+      "answerCount": 3
+    },
+    {
+      "id": 9,
+      "name": "الصيام",
+      "questionCount": 4,
+      "answerCount": 4
+    },
+    {
+      "id": 10,
+      "name": "الحج",
+      "questionCount": 3,
+      "answerCount": 3
+    },
+    {
+      "id": 11,
+      "name": "الآداب الإسلامية والأخلاق",
+      "questionCount": 3,
+      "answerCount": 3
+    },
+    {
+      "id": 12,
+      "name": "الملائكة",
+      "questionCount": 3,
+      "answerCount": 3
+    },
+    {
+      "id": 13,
+      "name": "اليوم الآخر والجنة والنار",
+      "questionCount": 3,
+      "answerCount": 3
+    },
+    {
+      "id": 14,
+      "name": "الحديث الشريف",
+      "questionCount": 2,
+      "answerCount": 2
+    }
+  ],
+  "warnings": [],
+  "unmatchedQuestions": [],
+  "orphanAnswerEntries": [],
+  "nameMismatches": []
+}

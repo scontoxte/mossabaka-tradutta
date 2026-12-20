@@ -1,0 +1,2563 @@
+[
+  {
+    "id": "category-1-question-1",
+    "categoryId": 1,
+    "questionNumber": 1,
+    "question": "من ربك؟",
+    "options": [
+      "ربي الله",
+      "ربي جبريل",
+      "ربي آدم"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-2",
+    "categoryId": 1,
+    "questionNumber": 2,
+    "question": "من خلق السماوات والأرض؟",
+    "options": [
+      "الملائكة",
+      "الله تعالى",
+      "الطبيعة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-3",
+    "categoryId": 1,
+    "questionNumber": 3,
+    "question": "من خلقنا ويميتنا ويرزقنا؟",
+    "options": [
+      "الله وحده لا شريك له",
+      "الأنبياء والرسل",
+      "الملائكة الكرام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-4",
+    "categoryId": 1,
+    "questionNumber": 4,
+    "question": "هل الله ينام؟",
+    "options": [
+      "نعم، ينام في الليل",
+      "لا، لا تأخذه سنة ولا نوم",
+      "ينام أحيانًا"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-5",
+    "categoryId": 1,
+    "questionNumber": 5,
+    "question": "ما معنى «لا إله إلا الله»؟",
+    "options": [
+      "لا خالق إلا الإنسان",
+      "لا معبود بحق إلا الله",
+      "لا نبي إلا محمد"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-6",
+    "categoryId": 1,
+    "questionNumber": 6,
+    "question": "ما هو ديننا؟",
+    "options": [
+      "ديننا الإسلام",
+      "ديننا اليهودية",
+      "ديننا النصرانية"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-7",
+    "categoryId": 1,
+    "questionNumber": 7,
+    "question": "من نبينا؟",
+    "options": [
+      "موسى عليه السلام",
+      "عيسى عليه السلام",
+      "محمد ﷺ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-1-question-8",
+    "categoryId": 1,
+    "questionNumber": 8,
+    "question": "أين الله؟",
+    "options": [
+      "فوق السماء",
+      "في الأرض فقط",
+      "في داخل القمر"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-9",
+    "categoryId": 1,
+    "questionNumber": 9,
+    "question": "كم عدد السماوات؟",
+    "options": [
+      "خمس سماوات",
+      "سبع سماوات",
+      "تسع سماوات"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-10",
+    "categoryId": 1,
+    "questionNumber": 10,
+    "question": "كم عدد الأرضين؟",
+    "options": [
+      "ثلاث",
+      "خمس",
+      "سبع"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-1-question-11",
+    "categoryId": 1,
+    "questionNumber": 11,
+    "question": "ما محل النية؟",
+    "options": [
+      "القلب",
+      "اللسان",
+      "اليدان"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-12",
+    "categoryId": 1,
+    "questionNumber": 12,
+    "question": "كم عدد أركان الإيمان؟",
+    "options": [
+      "خمسة",
+      "ستة",
+      "سبعة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-13",
+    "categoryId": 1,
+    "questionNumber": 13,
+    "question": "ما هي أركان الإيمان؟",
+    "options": [
+      "الشهادتان، والصلاة، والزكاة، والصوم، والحج",
+      "الإيمان بالله، ملائكته، كتبه، رسله، اليوم الآخر، والقدر خيره وشره",
+      "الإسلام، والإيمان، والإحسان"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-14",
+    "categoryId": 1,
+    "questionNumber": 14,
+    "question": "كم عدد أركان الإسلام؟",
+    "options": [
+      "أربعة",
+      "خمسة",
+      "ستة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-15",
+    "categoryId": 1,
+    "questionNumber": 15,
+    "question": "ما هي أركان الإسلام؟",
+    "options": [
+      "الشهادتان، إقام الصلاة، إيتاء الزكاة، صوم رمضان، وحج البيت",
+      "الإيمان بالله وملائكته وكتبه ورسله",
+      "التوحيد، والطهارة، والآداب"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-16",
+    "categoryId": 1,
+    "questionNumber": 16,
+    "question": "كم عدد الكتب السماوية المذكورة في الملف؟",
+    "options": [
+      "ثلاثة",
+      "أربعة",
+      "خمسة"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-1-question-17",
+    "categoryId": 1,
+    "questionNumber": 17,
+    "question": "ما أسماء الكتب السماوية؟",
+    "options": [
+      "التوراة، الإنجيل، الزبور، صحف إبراهيم، القرآن",
+      "القرآن، صحيح البخاري، صحيح مسلم",
+      "التوراة والإنجيل فقط"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-18",
+    "categoryId": 1,
+    "questionNumber": 18,
+    "question": "في أي سماء يوجد البيت المعمور؟",
+    "options": [
+      "السماء الأولى",
+      "السماء الرابعة",
+      "السماء السابعة"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-1-question-19",
+    "categoryId": 1,
+    "questionNumber": 19,
+    "question": "ما هي أنواع الشرك؟",
+    "options": [
+      "أكبر وأصغر، وظاهر وخفي",
+      "كبير وصغير فقط",
+      "قولي فقط"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-20",
+    "categoryId": 1,
+    "questionNumber": 20,
+    "question": "ما هو التوحيد؟",
+    "options": [
+      "الإيمان بأن الله واحد لا شريك له في ذاته وصفاته وأفعاله وأنه المستحق وحده للعبادة",
+      "الاكتفاء بالصلاة دون بقية الأركان",
+      "معرفة أسماء الأنبياء فقط"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-21",
+    "categoryId": 1,
+    "questionNumber": 21,
+    "question": "كم أنواع التوحيد؟",
+    "options": [
+      "نوعان",
+      "ثلاثة",
+      "أربعة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-22",
+    "categoryId": 1,
+    "questionNumber": 22,
+    "question": "ما هو توحيد الربوبية؟",
+    "options": [
+      "إفراد الله بالعبادة",
+      "الإيمان بأن الله هو الخالق والرازق والمدبر",
+      "الإيمان باليوم الآخر"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-23",
+    "categoryId": 1,
+    "questionNumber": 23,
+    "question": "ما هو توحيد الألوهية؟",
+    "options": [
+      "إفراد الله بالعبادة",
+      "الإيمان بالملائكة",
+      "الإيمان بالكتب السماوية"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-24",
+    "categoryId": 1,
+    "questionNumber": 24,
+    "question": "ما هو توحيد الأسماء والصفات؟",
+    "options": [
+      "الإيمان بما وصف الله به نفسه في كتابه وسنة نبيه من غير تشبيه",
+      "تشبيه صفات الله بصفات المخلوقين",
+      "إنكار الأسماء والصفات"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-25",
+    "categoryId": 1,
+    "questionNumber": 25,
+    "question": "هل يرى المؤمنون ربهم يوم القيامة؟",
+    "options": [
+      "لا يرونه أبدًا",
+      "نعم، يرونه رؤية حقيقية",
+      "يرونه في المنام فقط"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-26",
+    "categoryId": 1,
+    "questionNumber": 26,
+    "question": "ما الذنب الذي لا يغفره الله؟",
+    "options": [
+      "الكذب",
+      "الغيبة",
+      "الشرك بالله"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-1-question-27",
+    "categoryId": 1,
+    "questionNumber": 27,
+    "question": "ما معنى الإيمان؟",
+    "options": [
+      "التصديق بالقلب والقول باللسان والعمل بالجوارح",
+      "القول باللسان فقط",
+      "العمل دون نية"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-28",
+    "categoryId": 1,
+    "questionNumber": 28,
+    "question": "ما الذي يزيد الإيمان؟",
+    "options": [
+      "الغفلة واللهو",
+      "طاعة الله وذكره",
+      "كثرة الجدال"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-29",
+    "categoryId": 1,
+    "questionNumber": 29,
+    "question": "ما الذي ينقص الإيمان؟",
+    "options": [
+      "الصدقة",
+      "الذكر والاستغفار",
+      "المعاصي والذنوب"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-1-question-30",
+    "categoryId": 1,
+    "questionNumber": 30,
+    "question": "كم عدد مراتب الدين؟",
+    "options": [
+      "اثنتان",
+      "ثلاث",
+      "خمس"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-1-question-31",
+    "categoryId": 1,
+    "questionNumber": 31,
+    "question": "ما مراتب الدين؟",
+    "options": [
+      "الإسلام، الإيمان، الإحسان",
+      "الصلاة، الزكاة، الصوم",
+      "الطهارة، الوضوء، الغسل"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-32",
+    "categoryId": 1,
+    "questionNumber": 32,
+    "question": "ما معنى الإحسان؟",
+    "options": [
+      "أن تعبد الله كأنك تراه، فإن لم تكن تراه فإنه يراك",
+      "أن تصلي الفريضة فقط",
+      "أن تحفظ القرآن كاملًا"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-1-question-33",
+    "categoryId": 1,
+    "questionNumber": 33,
+    "question": "ما حكمة بعث الرسل؟",
+    "options": [
+      "جمع الأموال من الناس",
+      "إرشاد الناس لعبادة الله وحده، وإقامة الحجة عليهم",
+      "تعليم الناس التجارة فقط"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-1",
+    "categoryId": 2,
+    "questionNumber": 1,
+    "question": "من هو نبينا؟",
+    "options": [
+      "محمد بن عبد الله بن عبد المطلب",
+      "محمد بن عبد المطلب بن هاشم",
+      "محمد بن أبي طالب"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-2",
+    "categoryId": 2,
+    "questionNumber": 2,
+    "question": "أين ولد الرسول ﷺ؟",
+    "options": [
+      "في المدينة المنورة",
+      "في مكة المكرمة",
+      "في الطائف"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-3",
+    "categoryId": 2,
+    "questionNumber": 3,
+    "question": "في أي عام ولد النبي ﷺ؟",
+    "options": [
+      "في عام الحزن",
+      "في عام الفيل",
+      "في عام الوفود"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-4",
+    "categoryId": 2,
+    "questionNumber": 4,
+    "question": "ما اليوم الذي ولد فيه النبي ﷺ؟",
+    "options": [
+      "يوم الإثنين",
+      "يوم الجمعة",
+      "يوم الخميس"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-5",
+    "categoryId": 2,
+    "questionNumber": 5,
+    "question": "ما اسم أم النبي ﷺ؟",
+    "options": [
+      "حليمة السعدية",
+      "آمنة بنت وهب",
+      "فاطمة بنت أسد"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-6",
+    "categoryId": 2,
+    "questionNumber": 6,
+    "question": "ما اسم والد النبي ﷺ؟",
+    "options": [
+      "عبد المطلب بن هاشم",
+      "أبو طالب بن عبد المطلب",
+      "عبد الله بن عبد المطلب"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-2-question-7",
+    "categoryId": 2,
+    "questionNumber": 7,
+    "question": "من هو جد النبي ﷺ؟",
+    "options": [
+      "عبد المطلب",
+      "أبو لهب",
+      "العباس"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-8",
+    "categoryId": 2,
+    "questionNumber": 8,
+    "question": "من الذي سمى الرسول ﷺ محمدًا؟",
+    "options": [
+      "عمه أبو طالب",
+      "جده عبد المطلب",
+      "أمه آمنة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-9",
+    "categoryId": 2,
+    "questionNumber": 9,
+    "question": "كم كان عمر النبي ﷺ عندما توفي أبوه؟",
+    "options": [
+      "كان في بطن أمه",
+      "كان عمره سنتين",
+      "كان عمره ست سنين"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-10",
+    "categoryId": 2,
+    "questionNumber": 10,
+    "question": "كم كان عمره ﷺ عندما توفيت أمه؟",
+    "options": [
+      "أربع سنين",
+      "ست سنين",
+      "ثماني سنين"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-11",
+    "categoryId": 2,
+    "questionNumber": 11,
+    "question": "من تكفل بالنبي ﷺ بعد وفاة أمه؟",
+    "options": [
+      "جده عبد المطلب",
+      "عمه أبو طالب",
+      "عمه حمزة"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-12",
+    "categoryId": 2,
+    "questionNumber": 12,
+    "question": "من كفله بعد وفاة جده؟",
+    "options": [
+      "عمه العباس",
+      "عمه أبو طالب",
+      "أبو بكر الصديق"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-13",
+    "categoryId": 2,
+    "questionNumber": 13,
+    "question": "من مرضعات النبي ﷺ؟",
+    "options": [
+      "حليمة السعدية وثويبة",
+      "أسماء بنت أبي بكر",
+      "سمية بنت خياط"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-14",
+    "categoryId": 2,
+    "questionNumber": 14,
+    "question": "ما العمل الذي كان يقوم به النبي ﷺ قبل البعثة؟",
+    "options": [
+      "النجارة",
+      "كان يرعى الغنم",
+      "الحدادة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-15",
+    "categoryId": 2,
+    "questionNumber": 15,
+    "question": "ما لقب النبي ﷺ في قومه قبل البعثة؟",
+    "options": [
+      "الصادق الأمين",
+      "الفاروق",
+      "ذو النورين"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-16",
+    "categoryId": 2,
+    "questionNumber": 16,
+    "question": "من أول زوجات النبي ﷺ؟",
+    "options": [
+      "عائشة بنت أبي بكر",
+      "خديجة بنت خويلد رضي الله عنها",
+      "حفصة بنت عمر"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-17",
+    "categoryId": 2,
+    "questionNumber": 17,
+    "question": "من هي آخر زوجة تزوج بها النبي ﷺ؟",
+    "options": [
+      "ميمونة بنت الحارث",
+      "زينب بنت جحش",
+      "أم سلمة"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-18",
+    "categoryId": 2,
+    "questionNumber": 18,
+    "question": "كم كان عمر النبي ﷺ عندما تزوج خديجة؟",
+    "options": [
+      "عشرون سنة",
+      "خمس وعشرون سنة",
+      "أربعون سنة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-19",
+    "categoryId": 2,
+    "questionNumber": 19,
+    "question": "كم عدد أبناء النبي ﷺ من الذكور؟",
+    "options": [
+      "اثنان",
+      "ثلاثة",
+      "أربعة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-20",
+    "categoryId": 2,
+    "questionNumber": 20,
+    "question": "كم عدد أبناء النبي ﷺ من الإناث؟",
+    "options": [
+      "ثلاث",
+      "أربع",
+      "خمس"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-21",
+    "categoryId": 2,
+    "questionNumber": 21,
+    "question": "من أول من صلى مع النبي ﷺ؟",
+    "options": [
+      "خديجة بنت خويلد رضي الله عنها",
+      "عمر بن الخطاب",
+      "عثمان بن عفان"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-22",
+    "categoryId": 2,
+    "questionNumber": 22,
+    "question": "ما لقب زوجات النبي ﷺ؟",
+    "options": [
+      "سيدات القوم",
+      "أمهات المؤمنين",
+      "الصحابيات الأوليات"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-23",
+    "categoryId": 2,
+    "questionNumber": 23,
+    "question": "من هو عم النبي ﷺ الذي كان يؤذيه؟",
+    "options": [
+      "أبو طالب",
+      "حمزة",
+      "أبو لهب"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-2-question-24",
+    "categoryId": 2,
+    "questionNumber": 24,
+    "question": "من هو عم النبي ﷺ الذي كان يدافع عنه؟",
+    "options": [
+      "أبو طالب",
+      "أبو لهب",
+      "أبو جهل"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-25",
+    "categoryId": 2,
+    "questionNumber": 25,
+    "question": "ما اسم البلاد التي هاجر إليها المسلمون أولًا؟",
+    "options": [
+      "الشام",
+      "الحبشة",
+      "مصر"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-26",
+    "categoryId": 2,
+    "questionNumber": 26,
+    "question": "إلى أين هاجر النبي ﷺ؟",
+    "options": [
+      "إلى المدينة المنورة",
+      "إلى الطائف",
+      "إلى اليمن"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-27",
+    "categoryId": 2,
+    "questionNumber": 27,
+    "question": "من كان صاحب النبي ﷺ في الهجرة؟",
+    "options": [
+      "عمر بن الخطاب",
+      "أبو بكر الصديق رضي الله عنه",
+      "عثمان بن عفان"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-28",
+    "categoryId": 2,
+    "questionNumber": 28,
+    "question": "ما اسم الغار الذي اختبأ فيه النبي ﷺ أيام الهجرة؟",
+    "options": [
+      "غار حراء",
+      "غار ثور",
+      "جبل أحد"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-29",
+    "categoryId": 2,
+    "questionNumber": 29,
+    "question": "ما اسم الغار الذي كان يتحنث فيه النبي ﷺ قبل البعثة؟",
+    "options": [
+      "غار ثور",
+      "غار حراء",
+      "غار الطور"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-30",
+    "categoryId": 2,
+    "questionNumber": 30,
+    "question": "ما اسم الناقة التي كانت للنبي ﷺ؟",
+    "options": [
+      "القصواء",
+      "البراق",
+      "داحس"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-31",
+    "categoryId": 2,
+    "questionNumber": 31,
+    "question": "ما أول مسجد بناه النبي ﷺ؟",
+    "options": [
+      "المسجد الأقصى",
+      "مسجد قباء",
+      "مسجد الخيف"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-32",
+    "categoryId": 2,
+    "questionNumber": 32,
+    "question": "كم دامت الدعوة في مكة؟",
+    "options": [
+      "عشر سنين",
+      "ثلاث عشرة سنة",
+      "خمس عشرة سنة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-33",
+    "categoryId": 2,
+    "questionNumber": 33,
+    "question": "كم دامت الدعوة في المدينة؟",
+    "options": [
+      "عشر سنين",
+      "سبع سنين",
+      "ثلاث عشرة سنة"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-34",
+    "categoryId": 2,
+    "questionNumber": 34,
+    "question": "ما أول ما فعله النبي ﷺ بعد الهجرة؟",
+    "options": [
+      "بنى المسجد",
+      "فتح مكة",
+      "حج البيت"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-35",
+    "categoryId": 2,
+    "questionNumber": 35,
+    "question": "في أي سنة فتحت مكة؟",
+    "options": [
+      "في السنة الثانية للهجرة",
+      "في السنة السادسة للهجرة",
+      "في السنة الثامنة للهجرة"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-2-question-36",
+    "categoryId": 2,
+    "questionNumber": 36,
+    "question": "في أي سنة توفي النبي ﷺ؟",
+    "options": [
+      "في السنة العاشرة للهجرة",
+      "في السنة الحادية عشرة للهجرة",
+      "في السنة الثانية عشرة للهجرة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-37",
+    "categoryId": 2,
+    "questionNumber": 37,
+    "question": "أين توفي النبي ﷺ؟",
+    "options": [
+      "في المدينة المنورة",
+      "في مكة المكرمة",
+      "في الطائف"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-38",
+    "categoryId": 2,
+    "questionNumber": 38,
+    "question": "أين دفن النبي ﷺ؟",
+    "options": [
+      "في مقبرة البقيع",
+      "في حجرة عائشة رضي الله عنها في المسجد النبوي",
+      "في جبل أحد"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-2-question-39",
+    "categoryId": 2,
+    "questionNumber": 39,
+    "question": "كم عدد أعياد المسلمين؟",
+    "options": [
+      "عيدان (الفطر والأضحى)",
+      "ثلاثة أعياد",
+      "أربعة أعياد"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-40",
+    "categoryId": 2,
+    "questionNumber": 40,
+    "question": "من الرجل الذي وعده النبي ﷺ بسواري كسرى؟",
+    "options": [
+      "سراقة بن مالك",
+      "خالد بن الوليد",
+      "عمرو بن العاص"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-2-question-41",
+    "categoryId": 2,
+    "questionNumber": 41,
+    "question": "في أي عهد تحققت نبوءة النبي ﷺ في سراقة بن مالك؟",
+    "options": [
+      "في عهد أبي بكر الصديق",
+      "في عهد عمر بن الخطاب رضي الله عنه",
+      "في عهد عثمان بن عفان"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-1",
+    "categoryId": 3,
+    "questionNumber": 1,
+    "question": "من هو أول الأنبياء؟",
+    "options": [
+      "نوح عليه السلام",
+      "آدم عليه السلام",
+      "إدريس عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-2",
+    "categoryId": 3,
+    "questionNumber": 2,
+    "question": "من هو أبو البشر؟",
+    "options": [
+      "آدم عليه السلام",
+      "إبراهيم عليه السلام",
+      "نوح عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-3",
+    "categoryId": 3,
+    "questionNumber": 3,
+    "question": "مِمَّ خُلق آدم عليه السلام؟",
+    "options": [
+      "من نور",
+      "من نار",
+      "من تراب"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-3-question-4",
+    "categoryId": 3,
+    "questionNumber": 4,
+    "question": "كم عدد أولو العزم من الرسل؟",
+    "options": [
+      "ثلاثة",
+      "خمسة",
+      "سبعة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-5",
+    "categoryId": 3,
+    "questionNumber": 5,
+    "question": "من هم أولو العزم من الرسل؟",
+    "options": [
+      "نوح، وإبراهيم، وموسى، وعيسى، ومحمد عليهم السلام",
+      "آدم، وإدريس، ويوسف، وداود، وسليمان",
+      "هود، وصالح، وشعيب، ولوط، وأيوب"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-6",
+    "categoryId": 3,
+    "questionNumber": 6,
+    "question": "من هم أبناء الخالة من الأنبياء؟",
+    "options": [
+      "عيسى ويحيى عليهما السلام",
+      "موسى وهارون عليهما السلام",
+      "إسماعيل وإسحاق عليهما السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-7",
+    "categoryId": 3,
+    "questionNumber": 7,
+    "question": "من يوجد من الأنبياء في السماء الأولى؟",
+    "options": [
+      "آدم عليه السلام",
+      "يوسف عليه السلام",
+      "موسى عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-8",
+    "categoryId": 3,
+    "questionNumber": 8,
+    "question": "من يوجد في السماء الثانية؟",
+    "options": [
+      "هارون عليه السلام",
+      "يحيى وعيسى عليهما السلام",
+      "إدريس عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-9",
+    "categoryId": 3,
+    "questionNumber": 9,
+    "question": "من يوجد في السماء الثالثة؟",
+    "options": [
+      "إبراهيم عليه السلام",
+      "يوسف عليه السلام",
+      "آدم عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-10",
+    "categoryId": 3,
+    "questionNumber": 10,
+    "question": "من يوجد في السماء الرابعة؟",
+    "options": [
+      "إدريس عليه السلام",
+      "موسى عليه السلام",
+      "يحيى عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-11",
+    "categoryId": 3,
+    "questionNumber": 11,
+    "question": "من يوجد في السماء الخامسة؟",
+    "options": [
+      "يوسف عليه السلام",
+      "هارون عليه السلام",
+      "آدم عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-12",
+    "categoryId": 3,
+    "questionNumber": 12,
+    "question": "من يوجد في السماء السادسة؟",
+    "options": [
+      "موسى عليه السلام",
+      "إدريس عليه السلام",
+      "عيسى عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-13",
+    "categoryId": 3,
+    "questionNumber": 13,
+    "question": "من يوجد في السماء السابعة؟",
+    "options": [
+      "إبراهيم عليه السلام",
+      "هارون عليه السلام",
+      "يوسف عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-14",
+    "categoryId": 3,
+    "questionNumber": 14,
+    "question": "من النبي الذي بنيت الكعبة على يديه؟",
+    "options": [
+      "موسى وهارون عليهما السلام",
+      "إبراهيم وابنه إسماعيل عليهما السلام",
+      "داود وسليمان عليهما السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-15",
+    "categoryId": 3,
+    "questionNumber": 15,
+    "question": "ما لقب إبراهيم عليه السلام؟",
+    "options": [
+      "خليل الله",
+      "كليم الله",
+      "ذو النون"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-16",
+    "categoryId": 3,
+    "questionNumber": 16,
+    "question": "من النبي الذي صنع السفينة؟",
+    "options": [
+      "نوح عليه السلام",
+      "يونس عليه السلام",
+      "صالح عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-17",
+    "categoryId": 3,
+    "questionNumber": 17,
+    "question": "كم دامت دعوة نوح عليه السلام؟",
+    "options": [
+      "مائة سنة",
+      "خمسمائة سنة",
+      "ألف سنة إلا خمسين عامًا"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-3-question-18",
+    "categoryId": 3,
+    "questionNumber": 18,
+    "question": "من هو كليم الله؟",
+    "options": [
+      "موسى عليه السلام",
+      "إبراهيم عليه السلام",
+      "عيسى عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-19",
+    "categoryId": 3,
+    "questionNumber": 19,
+    "question": "ما اسم الجبل الذي كلم الله عليه موسى عليه السلام؟",
+    "options": [
+      "جبل أحد",
+      "جبل الطور",
+      "جبل عرفات"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-20",
+    "categoryId": 3,
+    "questionNumber": 20,
+    "question": "من هو النبي الذي ألقي في النار؟",
+    "options": [
+      "إبراهيم عليه السلام",
+      "يوسف عليه السلام",
+      "يونس عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-21",
+    "categoryId": 3,
+    "questionNumber": 21,
+    "question": "من هو النبي الذي ألقي في البئر؟",
+    "options": [
+      "إسماعيل عليه السلام",
+      "يوسف عليه السلام",
+      "يعقوب عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-22",
+    "categoryId": 3,
+    "questionNumber": 22,
+    "question": "من هو النبي الذي ابتلعه الحوت؟",
+    "options": [
+      "أيوب عليه السلام",
+      "يونس عليه السلام",
+      "نوح عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-23",
+    "categoryId": 3,
+    "questionNumber": 23,
+    "question": "ما دعاء ذي النون في بطن الحوت؟",
+    "options": [
+      "لا إله إلا أنت سبحانك إني كنت من الظالمين",
+      "رب اشرح لي صدري",
+      "ربنا آتنا في الدنيا حسنة"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-24",
+    "categoryId": 3,
+    "questionNumber": 24,
+    "question": "من هو النبي الذي رفعه الله إلى السماء؟",
+    "options": [
+      "موسى عليه السلام",
+      "عيسى عليه السلام",
+      "يحيى عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-25",
+    "categoryId": 3,
+    "questionNumber": 25,
+    "question": "من هو النبي الذي ليس له أب ولا أم؟",
+    "options": [
+      "آدم عليه السلام",
+      "عيسى عليه السلام",
+      "إسماعيل عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-26",
+    "categoryId": 3,
+    "questionNumber": 26,
+    "question": "من هو النبي الذي قال الله عنه «أبو الأنبياء»؟",
+    "options": [
+      "إبراهيم عليه السلام",
+      "نوح عليه السلام",
+      "يعقوب عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-27",
+    "categoryId": 3,
+    "questionNumber": 27,
+    "question": "من هو النبي الذي كان يعمل بالحدادة؟",
+    "options": [
+      "سليمان عليه السلام",
+      "داود عليه السلام",
+      "زكريا عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-28",
+    "categoryId": 3,
+    "questionNumber": 28,
+    "question": "من النبي الذي نصح النبي ﷺ بطلب التخفيف في الصلاة؟",
+    "options": [
+      "إبراهيم عليه السلام",
+      "موسى عليه السلام",
+      "عيسى عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-29",
+    "categoryId": 3,
+    "questionNumber": 29,
+    "question": "من هو النبي الذي كان نبيًا وملكًا وعُلّم منطق الطير؟",
+    "options": [
+      "سليمان عليه السلام",
+      "يوسف عليه السلام",
+      "إدريس عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-30",
+    "categoryId": 3,
+    "questionNumber": 30,
+    "question": "من هو النبي الذي ابتلاه الله بالمرض فصبر؟",
+    "options": [
+      "أيوب عليه السلام",
+      "يونس عليه السلام",
+      "شعيب عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-31",
+    "categoryId": 3,
+    "questionNumber": 31,
+    "question": "من هو النبي الذي بُعث إلى فرعون وألقى عصاه فصارت ثعبانًا؟",
+    "options": [
+      "موسى عليه السلام",
+      "صالح عليه السلام",
+      "هود عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-32",
+    "categoryId": 3,
+    "questionNumber": 32,
+    "question": "من هو النبي الذي تكلم في المهد وأحيا الله له الموتى؟",
+    "options": [
+      "يحيى عليه السلام",
+      "عيسى عليه السلام",
+      "إسماعيل عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-33",
+    "categoryId": 3,
+    "questionNumber": 33,
+    "question": "من هو النبي الذي فداه الله بذبح عظيم؟",
+    "options": [
+      "إسماعيل عليه السلام",
+      "يوسف عليه السلام",
+      "موسى عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-34",
+    "categoryId": 3,
+    "questionNumber": 34,
+    "question": "من هو النبي الذي أرسله الله إلى أهل مدين؟",
+    "options": [
+      "لوط عليه السلام",
+      "شعيب عليه السلام",
+      "هود عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-35",
+    "categoryId": 3,
+    "questionNumber": 35,
+    "question": "من هو النبي الذي أمر الله الملائكة بالسجود له؟",
+    "options": [
+      "آدم عليه السلام",
+      "نوح عليه السلام",
+      "إبراهيم عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-36",
+    "categoryId": 3,
+    "questionNumber": 36,
+    "question": "من هو النبي الذي أنزل الله عليه الزبور؟",
+    "options": [
+      "داود عليه السلام",
+      "موسى عليه السلام",
+      "عيسى عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-37",
+    "categoryId": 3,
+    "questionNumber": 37,
+    "question": "من هو النبي الذي أنزل الله عليه التوراة؟",
+    "options": [
+      "عيسى عليه السلام",
+      "موسى عليه السلام",
+      "داود عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-38",
+    "categoryId": 3,
+    "questionNumber": 38,
+    "question": "من هو النبي الذي أنزل الله عليه الإنجيل؟",
+    "options": [
+      "عيسى عليه السلام",
+      "داود عليه السلام",
+      "إبراهيم عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-39",
+    "categoryId": 3,
+    "questionNumber": 39,
+    "question": "من أكثر الأنبياء ذكرًا في القرآن الكريم؟",
+    "options": [
+      "إبراهيم عليه السلام",
+      "موسى عليه السلام",
+      "نوح عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-3-question-40",
+    "categoryId": 3,
+    "questionNumber": 40,
+    "question": "من أبو سليمان عليه السلام؟",
+    "options": [
+      "داود عليه السلام",
+      "يعقوب عليه السلام",
+      "زكريا عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-41",
+    "categoryId": 3,
+    "questionNumber": 41,
+    "question": "من خاتم النبيين وأفضل الأنبياء وأول من يؤذن له بدخول الجنة؟",
+    "options": [
+      "محمد ﷺ",
+      "عيسى عليه السلام",
+      "موسى عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-3-question-42",
+    "categoryId": 3,
+    "questionNumber": 42,
+    "question": "من الذي بشّر بقدوم النبي محمد ﷺ وكان قبله مباشرة؟",
+    "options": [
+      "عيسى عليه السلام",
+      "يوسف عليه السلام",
+      "سليمان عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-1",
+    "categoryId": 4,
+    "questionNumber": 1,
+    "question": "من أول من آمن بالنبي ﷺ من الرجال؟",
+    "options": [
+      "أبو بكر الصديق رضي الله عنه",
+      "عمر بن الخطاب رضي الله عنه",
+      "عثمان بن عفان رضي الله عنه"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-2",
+    "categoryId": 4,
+    "questionNumber": 2,
+    "question": "من أول من آمن من النساء؟",
+    "options": [
+      "عائشة بنت أبي بكر",
+      "خديجة بنت خويلد رضي الله عنها",
+      "أسماء بنت أبي بكر"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-4-question-3",
+    "categoryId": 4,
+    "questionNumber": 3,
+    "question": "من أول من آمن من الصبيان؟",
+    "options": [
+      "علي بن أبي طالب رضي الله عنه",
+      "عبد الله بن عباس",
+      "أنس بن مالك"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-4",
+    "categoryId": 4,
+    "questionNumber": 4,
+    "question": "من هو أول مؤذن في الإسلام؟",
+    "options": [
+      "بلال بن رباح رضي الله عنه",
+      "صهيب الرومي",
+      "سلمان الفارسي"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-5",
+    "categoryId": 4,
+    "questionNumber": 5,
+    "question": "من هو أول خليفة في الإسلام؟",
+    "options": [
+      "عمر بن الخطاب",
+      "أبو بكر الصديق رضي الله عنه",
+      "علي بن أبي طالب"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-4-question-6",
+    "categoryId": 4,
+    "questionNumber": 6,
+    "question": "من هو ثاني الخلفاء الراشدين وأول من لقب بأمير المؤمنين؟",
+    "options": [
+      "عمر بن الخطاب رضي الله عنه",
+      "عثمان بن عفان رضي الله عنه",
+      "علي بن أبي طالب رضي الله عنه"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-7",
+    "categoryId": 4,
+    "questionNumber": 7,
+    "question": "من هو ثالث الخلفاء الراشدين وذو النورين والحيي؟",
+    "options": [
+      "عمر بن الخطاب",
+      "عثمان بن عفان رضي الله عنه",
+      "الزبير بن العوام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-4-question-8",
+    "categoryId": 4,
+    "questionNumber": 8,
+    "question": "من هو رابع الخلفاء الراشدين والذي نام في فراش النبي ﷺ ليلة الهجرة؟",
+    "options": [
+      "علي بن أبي طالب رضي الله عنه",
+      "أبو بكر الصديق",
+      "طلحة بن عبيد الله"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-9",
+    "categoryId": 4,
+    "questionNumber": 9,
+    "question": "من هو سيد الشهداء؟",
+    "options": [
+      "مصعب بن عمير",
+      "حمزة بن عبد المطلب رضي الله عنه",
+      "جعفر بن أبي طالب"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-4-question-10",
+    "categoryId": 4,
+    "questionNumber": 10,
+    "question": "من هو أمين الأمة؟",
+    "options": [
+      "أبو عبيدة بن الجراح رضي الله عنه",
+      "معاذ بن جبل",
+      "سعد بن أبي وقاص"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-11",
+    "categoryId": 4,
+    "questionNumber": 11,
+    "question": "من هو صاحب سر رسول الله ﷺ؟",
+    "options": [
+      "حذيفة بن اليمان رضي الله عنه",
+      "أبو هريرة",
+      "زيد بن ثابت"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-12",
+    "categoryId": 4,
+    "questionNumber": 12,
+    "question": "من هو حِبُّ النبي ﷺ والصحابي الذي ذُكر اسمه في القرآن؟",
+    "options": [
+      "زيد بن حارثة رضي الله عنه",
+      "خالد بن الوليد",
+      "بلال بن رباح"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-13",
+    "categoryId": 4,
+    "questionNumber": 13,
+    "question": "من أول شهيدة في الإسلام؟",
+    "options": [
+      "أسماء بنت أبي بكر",
+      "سمية بنت خياط رضي الله عنها",
+      "نسيبة بنت كعب"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-4-question-14",
+    "categoryId": 4,
+    "questionNumber": 14,
+    "question": "من هو أول سفير في الإسلام؟",
+    "options": [
+      "مصعب بن عمير رضي الله عنه",
+      "عمرو بن العاص",
+      "سلمان الفارسي"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-15",
+    "categoryId": 4,
+    "questionNumber": 15,
+    "question": "من الصحابي الذي دفع له النبي ﷺ مفتاح الكعبة يوم الفتح؟",
+    "options": [
+      "عثمان بن طلحة رضي الله عنه",
+      "العباس بن عبد المطلب",
+      "عبد الله بن مسعود"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-16",
+    "categoryId": 4,
+    "questionNumber": 16,
+    "question": "من الصحابي الذي اهتز لموته عرش الرحمن؟",
+    "options": [
+      "سعد بن معاذ رضي الله عنه",
+      "سعد بن أبي وقاص",
+      "حمزة بن عبد المطلب"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-17",
+    "categoryId": 4,
+    "questionNumber": 17,
+    "question": "من الصحابي الذي كان يُلقب بسيف الله؟",
+    "options": [
+      "خالد بن الوليد رضي الله عنه",
+      "أبو عبيدة بن الجراح",
+      "جعفر بن أبي طالب"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-18",
+    "categoryId": 4,
+    "questionNumber": 18,
+    "question": "من الصحابي الذي كانت شهادته تعدل شهادة رجلين؟",
+    "options": [
+      "خزيمة بن ثابت رضي الله عنه",
+      "زيد بن ثابت",
+      "عبد الله بن سلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-19",
+    "categoryId": 4,
+    "questionNumber": 19,
+    "question": "من الصحابية التي كانت تسمى ذات النطاقين؟",
+    "options": [
+      "عائشة بنت أبي بكر",
+      "أسماء بنت أبي بكر رضي الله عنها",
+      "فاطمة الزهراء"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-4-question-20",
+    "categoryId": 4,
+    "questionNumber": 20,
+    "question": "من الصحابي الذي كان يسمى ترجمان القرآن؟",
+    "options": [
+      "عبد الله بن عباس رضي الله عنهما",
+      "أبو هريرة",
+      "أنس بن مالك"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-21",
+    "categoryId": 4,
+    "questionNumber": 21,
+    "question": "من الصحابي الذي كان أعلم الناس بالحلال والحرام؟",
+    "options": [
+      "معاذ بن جبل رضي الله عنه",
+      "بلال بن رباح",
+      "صهيب الرومي"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-22",
+    "categoryId": 4,
+    "questionNumber": 22,
+    "question": "من الصحابي الذي جمع القرآن في عهد أبي بكر؟",
+    "options": [
+      "زيد بن ثابت رضي الله عنه",
+      "عبد الله بن عمر",
+      "خالد بن الوليد"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-23",
+    "categoryId": 4,
+    "questionNumber": 23,
+    "question": "من الصحابي الذي أرسل لقراءة القرآن في الكوفة؟",
+    "options": [
+      "عبد الله بن مسعود رضي الله عنه",
+      "أبو ذر الغفاري",
+      "سلمان الفارسي"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-24",
+    "categoryId": 4,
+    "questionNumber": 24,
+    "question": "من هي المرأة التي ذكر اسمها في القرآن؟",
+    "options": [
+      "آسية امرأة فرعون",
+      "مريم بنت عمران عليها السلام",
+      "خديجة بنت خويلد"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-4-question-25",
+    "categoryId": 4,
+    "questionNumber": 25,
+    "question": "من الصحابي الذي كان يكثر الرواية عن النبي ﷺ؟",
+    "options": [
+      "أبو هريرة رضي الله عنه",
+      "عثمان بن عفان",
+      "سعد بن معاذ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-4-question-26",
+    "categoryId": 4,
+    "questionNumber": 26,
+    "question": "بماذا لقب جعفر بن أبي طالب رضي الله عنه؟",
+    "options": [
+      "جعفر الطيار",
+      "ذو النورين",
+      "الفاروق"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-5-question-1",
+    "categoryId": 5,
+    "questionNumber": 1,
+    "question": "كم عدد سور المصحف الشريف؟",
+    "options": [
+      "110 سور",
+      "114 سورة",
+      "120 سورة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-2",
+    "categoryId": 5,
+    "questionNumber": 2,
+    "question": "ما أول سورة وأعظم سورة في المصحف؟",
+    "options": [
+      "سورة البقرة",
+      "سورة الفاتحة",
+      "سورة الإخلاص"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-3",
+    "categoryId": 5,
+    "questionNumber": 3,
+    "question": "ما آخر سورة في القرآن الكريم؟",
+    "options": [
+      "سورة الفلق",
+      "سورة الناس",
+      "سورة النصر"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-4",
+    "categoryId": 5,
+    "questionNumber": 4,
+    "question": "ما أعظم آية في القرآن وفي أي سورة تقع؟",
+    "options": [
+      "آية الكرسي في سورة البقرة",
+      "آية الدين في سورة آل عمران",
+      "آية النور في سورة النساء"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-5-question-5",
+    "categoryId": 5,
+    "questionNumber": 5,
+    "question": "ما أول آية نزلت من القرآن؟",
+    "options": [
+      "﴿اقرأ باسم ربك الذي خلق﴾",
+      "﴿يا أيها المدثر﴾",
+      "﴿الحمد لله رب العالمين﴾"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-5-question-6",
+    "categoryId": 5,
+    "questionNumber": 6,
+    "question": "ما هي أطول سورة في القرآن؟",
+    "options": [
+      "سورة آل عمران",
+      "سورة البقرة",
+      "سورة النساء"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-7",
+    "categoryId": 5,
+    "questionNumber": 7,
+    "question": "ما أقصر سورة في القرآن؟",
+    "options": [
+      "سورة العصر",
+      "سورة الكوثر",
+      "سورة الإخلاص"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-8",
+    "categoryId": 5,
+    "questionNumber": 8,
+    "question": "ما السورة التي لا بسملة فيها؟",
+    "options": [
+      "سورة التوبة",
+      "سورة الأنفال",
+      "سورة هود"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-5-question-9",
+    "categoryId": 5,
+    "questionNumber": 9,
+    "question": "ما السورة التي ذُكرت فيها البسملة مرتين؟",
+    "options": [
+      "سورة النحل",
+      "سورة النمل",
+      "سورة القصص"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-10",
+    "categoryId": 5,
+    "questionNumber": 10,
+    "question": "ما السورة التي تسمى «المنجية»؟",
+    "options": [
+      "سورة يس",
+      "سورة الملك",
+      "سورة الواقعة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-11",
+    "categoryId": 5,
+    "questionNumber": 11,
+    "question": "في أي سورة وردت آية الوضوء؟",
+    "options": [
+      "سورة المائدة",
+      "سورة البقرة",
+      "سورة الأنعام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-5-question-12",
+    "categoryId": 5,
+    "questionNumber": 12,
+    "question": "ما السورة التي تحتوي على سجدتين؟",
+    "options": [
+      "سورة السجدة",
+      "سورة الحج",
+      "سورة فصلت"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-13",
+    "categoryId": 5,
+    "questionNumber": 13,
+    "question": "في أي شهر وفي أي ليلة نزل القرآن؟",
+    "options": [
+      "شهر رمضان في ليلة القدر",
+      "شهر شعبان في ليلة النصف",
+      "شهر ذي الحجة في يوم عرفة"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-5-question-14",
+    "categoryId": 5,
+    "questionNumber": 14,
+    "question": "كم عدد أجزاء القرآن الكريم وأحزابه؟",
+    "options": [
+      "20 جزءًا و40 حزبًا",
+      "30 جزءًا و60 حزبًا",
+      "40 جزءًا و80 حزبًا"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-15",
+    "categoryId": 5,
+    "questionNumber": 15,
+    "question": "كم دام نزول القرآن الكريم؟",
+    "options": [
+      "عشر سنوات",
+      "ثلاث وعشرون سنة",
+      "ثلاثون سنة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-5-question-16",
+    "categoryId": 5,
+    "questionNumber": 16,
+    "question": "من هو الملك الموكل بتنزيل القرآن؟",
+    "options": [
+      "جبريل عليه السلام",
+      "ميكائيل عليه السلام",
+      "إسرافيل عليه السلام"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-6-question-1",
+    "categoryId": 6,
+    "questionNumber": 1,
+    "question": "كم أنواع الطهارة؟",
+    "options": [
+      "نوعان: حسية ومعنوية",
+      "ثلاثة أنواع",
+      "نوع واحد"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-6-question-2",
+    "categoryId": 6,
+    "questionNumber": 2,
+    "question": "بماذا تصح الطهارة؟",
+    "options": [
+      "بالماء الطاهر أو التيمم عند انعدام الماء",
+      "بأي سائل",
+      "بالعطر فقط"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-6-question-3",
+    "categoryId": 6,
+    "questionNumber": 3,
+    "question": "هل يصح الغسل بماء البحر؟",
+    "options": [
+      "لا يصح لأنه مالح",
+      "نعم، هو الطهور ماؤه الحل ميتته",
+      "يكره فقط"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-6-question-4",
+    "categoryId": 6,
+    "questionNumber": 4,
+    "question": "هل يصح الغسل أو الوضوء دون نية؟",
+    "options": [
+      "نعم يصح",
+      "لا، لا بد من النية",
+      "يصح في الصيف فقط"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-6-question-5",
+    "categoryId": 6,
+    "questionNumber": 5,
+    "question": "ما حكم من ترك بقعة من أعضاء الوضوء لم يصلها الماء؟",
+    "options": [
+      "يصح وضوؤه",
+      "لا يصح وضوؤه",
+      "يعيد الصلاة فقط"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-6-question-6",
+    "categoryId": 6,
+    "questionNumber": 6,
+    "question": "كم مرة يُمسح الرأس في الوضوء؟",
+    "options": [
+      "مرة واحدة",
+      "ثلاث مرات",
+      "مرتان"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-6-question-7",
+    "categoryId": 6,
+    "questionNumber": 7,
+    "question": "ما مدة المسح على الخفين للمقيم وللمسافر؟",
+    "options": [
+      "يوم وليلة للمقيم، وثلاثة أيام للمسافر",
+      "ثلاثة أيام للمقيم، وأسبوع للمسافر",
+      "يومان للجميع"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-6-question-8",
+    "categoryId": 6,
+    "questionNumber": 8,
+    "question": "بماذا يصح التيمم؟",
+    "options": [
+      "بالتراب والحجر والرمل",
+      "بالخشب فقط",
+      "بالورق"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-7-question-1",
+    "categoryId": 7,
+    "questionNumber": 1,
+    "question": "كم عدد الصلوات المفروضة في اليوم والليلة؟",
+    "options": [
+      "ثلاث صلوات",
+      "خمس صلوات",
+      "سبع صلوات"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-7-question-2",
+    "categoryId": 7,
+    "questionNumber": 2,
+    "question": "في أي ليلة فُرضت الصلاة؟",
+    "options": [
+      "ليلة القدر",
+      "ليلة الإسراء والمعراج",
+      "ليلة الهجرة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-7-question-3",
+    "categoryId": 7,
+    "questionNumber": 3,
+    "question": "ما هي الصلاة الوسطى؟",
+    "options": [
+      "صلاة الظهر",
+      "صلاة العصر",
+      "صلاة الفجر"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-7-question-4",
+    "categoryId": 7,
+    "questionNumber": 4,
+    "question": "كم عدد أعضاء السجود؟",
+    "options": [
+      "خمسة",
+      "سبعة",
+      "ثمانية"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-7-question-5",
+    "categoryId": 7,
+    "questionNumber": 5,
+    "question": "ما أول ما يُسأل عنه العبد يوم القيامة؟",
+    "options": [
+      "الصيام",
+      "الصلاة",
+      "الزكاة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-7-question-6",
+    "categoryId": 7,
+    "questionNumber": 6,
+    "question": "ماذا يُقال في الركوع وفي السجود؟",
+    "options": [
+      "سبحان ربي العظيم في الركوع، وسبحان ربي الأعلى في السجود",
+      "الله أكبر في الاثنين فقط",
+      "سبحان ربي الأعلى في الركوع، والعظيم في السجود"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-7-question-7",
+    "categoryId": 7,
+    "questionNumber": 7,
+    "question": "ما فضل صلاة الجماعة على صلاة الفذ؟",
+    "options": [
+      "سبع درجات",
+      "سبع وعشرون درجة",
+      "عشر درجات"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-7-question-8",
+    "categoryId": 7,
+    "questionNumber": 8,
+    "question": "ما فضل الصلاة في المسجد الحرام، والنبوي، والأقصى؟",
+    "options": [
+      "مائة ألف، وألف، وخمسمائة صلاة",
+      "ألف، ومائة، وخمسون صلاة",
+      "متساوية في الأجر"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-7-question-9",
+    "categoryId": 7,
+    "questionNumber": 9,
+    "question": "ما الصلاة التي لا ركوع فيها ولا سجود؟",
+    "options": [
+      "صلاة الكسوف",
+      "صلاة الجنازة",
+      "صلاة الاستسقاء"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-7-question-10",
+    "categoryId": 7,
+    "questionNumber": 10,
+    "question": "كم أقل ركعات صلاة الوتر؟",
+    "options": [
+      "ركعة واحدة",
+      "ثلاث ركعات",
+      "خمس ركعات"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-8-question-1",
+    "categoryId": 8,
+    "questionNumber": 1,
+    "question": "ما نسبة الزكاة في الأموال النقدية؟",
+    "options": [
+      "ربع العشر (2.5%)",
+      "العشر (10%)",
+      "نصف العشر (5%)"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-8-question-2",
+    "categoryId": 8,
+    "questionNumber": 2,
+    "question": "ما نصاب الزكاة في الذهب؟",
+    "options": [
+      "50 غرامًا",
+      "85 غرامًا",
+      "100 غرام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-8-question-3",
+    "categoryId": 8,
+    "questionNumber": 3,
+    "question": "كم عدد أصناف المستحقين للزكاة؟",
+    "options": [
+      "خمسة",
+      "سبعة",
+      "ثمانية"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-9-question-1",
+    "categoryId": 9,
+    "questionNumber": 1,
+    "question": "في أي سنة فُرض الصيام؟",
+    "options": [
+      "السنة الأولى للهجرة",
+      "السنة الثانية للهجرة",
+      "السنة التاسعة للهجرة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-9-question-2",
+    "categoryId": 9,
+    "questionNumber": 2,
+    "question": "ما الباب الذي يدخل منه الصائمون إلى الجنة؟",
+    "options": [
+      "باب الصلاة",
+      "باب الريان",
+      "باب الصدقة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-9-question-3",
+    "categoryId": 9,
+    "questionNumber": 3,
+    "question": "ما فضل صوم يوم عرفة لغير الحاج؟",
+    "options": [
+      "يكفر ذنوب سنة",
+      "يكفر ذنوب سنتين",
+      "كصيام الدهر"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-9-question-4",
+    "categoryId": 9,
+    "questionNumber": 4,
+    "question": "ما حكم من أكل ناسيًا في نهار رمضان؟",
+    "options": [
+      "بطل صومه",
+      "صومه صحيح",
+      "عليه كفارة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-10-question-1",
+    "categoryId": 10,
+    "questionNumber": 1,
+    "question": "في أي سنة فُرض الحج؟",
+    "options": [
+      "السنة التاسعة للهجرة",
+      "السنة الثانية للهجرة",
+      "السنة الخامسة للهجرة"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-10-question-2",
+    "categoryId": 10,
+    "questionNumber": 2,
+    "question": "ما هو «يوم التروية»؟",
+    "options": [
+      "اليوم الثامن من ذي الحجة",
+      "اليوم التاسع من ذي الحجة",
+      "اليوم العاشر من ذي الحجة"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-10-question-3",
+    "categoryId": 10,
+    "questionNumber": 3,
+    "question": "كم مرة حج النبي ﷺ وما اسم حجته؟",
+    "options": [
+      "مرتين",
+      "مرة واحدة (حجة الوداع)",
+      "ثلاث مرات"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-11-question-1",
+    "categoryId": 11,
+    "questionNumber": 1,
+    "question": "كم حسنة في قول «السلام عليكم ورحمة الله وبركاته»؟",
+    "options": [
+      "عشر حسنات",
+      "عشرون حسنة",
+      "ثلاثون حسنة"
+    ],
+    "correctAnswerIndex": 2,
+    "correctAnswerLetter": "ج"
+  },
+  {
+    "id": "category-11-question-2",
+    "categoryId": 11,
+    "questionNumber": 2,
+    "question": "ماذا نقول عند الخروج من الحمام؟",
+    "options": [
+      "غفرانك",
+      "بسم الله",
+      "الحمد لله"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-11-question-3",
+    "categoryId": 11,
+    "questionNumber": 3,
+    "question": "ماذا نقول إذا نسينا التسمية قبل الأكل؟",
+    "options": [
+      "بسم الله أوله وآخره",
+      "أستغفر الله",
+      "لا نقول شيئًا"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-12-question-1",
+    "categoryId": 12,
+    "questionNumber": 1,
+    "question": "مِمَّ خُلقت الملائكة؟",
+    "options": [
+      "من نور",
+      "من تراب",
+      "من نار"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-12-question-2",
+    "categoryId": 12,
+    "questionNumber": 2,
+    "question": "من الملك الموكل بالمطر؟",
+    "options": [
+      "جبريل عليه السلام",
+      "ميكائيل عليه السلام",
+      "إسرافيل عليه السلام"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-12-question-3",
+    "categoryId": 12,
+    "questionNumber": 3,
+    "question": "من خازن النار ومن الموكل بالجنة؟",
+    "options": [
+      "مالك خازن النار، ورضوان خازن الجنة",
+      "رضوان خازن النار، ومالك خازن الجنة",
+      "منكر ونكير"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-13-question-1",
+    "categoryId": 13,
+    "questionNumber": 1,
+    "question": "من هما الملكان اللذان يسألان الميت في قبره؟",
+    "options": [
+      "منكر ونكير",
+      "هاروت وماروت",
+      "جبريل وميكائيل"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-13-question-2",
+    "categoryId": 13,
+    "questionNumber": 2,
+    "question": "ما أعلى درجة في الجنة؟",
+    "options": [
+      "الفردوس الأعلى",
+      "دار السلام",
+      "جنة المأوى"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-13-question-3",
+    "categoryId": 13,
+    "questionNumber": 3,
+    "question": "ما هي أعظم نعمة في الجنة؟",
+    "options": [
+      "الأنهار والقصور",
+      "رؤية وجه الله تعالى",
+      "الفواكه المتنوعة"
+    ],
+    "correctAnswerIndex": 1,
+    "correctAnswerLetter": "ب"
+  },
+  {
+    "id": "category-14-question-1",
+    "categoryId": 14,
+    "questionNumber": 1,
+    "question": "ما أصح كتب الحديث؟",
+    "options": [
+      "صحيح البخاري ثم صحيح مسلم",
+      "سنن أبي داود والترمذي",
+      "موطأ مالك"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  },
+  {
+    "id": "category-14-question-2",
+    "categoryId": 14,
+    "questionNumber": 2,
+    "question": "ما المقصود بالحديث القدسي؟",
+    "options": [
+      "كلام الله تعالى بلفظ النبي ﷺ",
+      "كلام الصحابة",
+      "كلام الفقهاء"
+    ],
+    "correctAnswerIndex": 0,
+    "correctAnswerLetter": "أ"
+  }
+]

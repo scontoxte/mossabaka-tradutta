@@ -1,0 +1,82 @@
+{
+  "category-5-question-1": {
+    "question": "Quante sono le sure del Nobile Corano?",
+    "options": ["110 sure", "114 sure", "120 sure"]
+  },
+  "category-5-question-2": {
+    "question": "Qual è la prima sura e la più grande del Corano?",
+    "options": ["la sura Al-Baqara", "la sura Al-Fatiha", "la sura Al-Ikhlas"]
+  },
+  "category-5-question-3": {
+    "question": "Qual è l'ultima sura del Nobile Corano?",
+    "options": ["la sura Al-Falaq", "la sura An-Nas", "la sura An-Nasr"]
+  },
+  "category-5-question-4": {
+    "question": "Qual è il versetto più grande del Corano e in quale sura si trova?",
+    "options": [
+      "il versetto del Trono nella sura Al-Baqara",
+      "il versetto del Debito nella sura Al Imran",
+      "il versetto della Luce nella sura An-Nisa"
+    ]
+  },
+  "category-5-question-5": {
+    "question": "Qual è il primo versetto rivelato del Corano?",
+    "options": [
+      "«Leggi! Nel nome del tuo Signore che ha creato»",
+      "«O tu che sei avvolto nel mantello»",
+      "«La lode appartiene ad Allah, il Signore dei mondi»"
+    ]
+  },
+  "category-5-question-6": {
+    "question": "Qual è la sura più lunga del Corano?",
+    "options": ["la sura Al Imran", "la sura Al-Baqara", "la sura An-Nisa"]
+  },
+  "category-5-question-7": {
+    "question": "Qual è la sura più corta del Corano?",
+    "options": ["la sura Al-Asr", "la sura Al-Kawthar", "la sura Al-Ikhlas"]
+  },
+  "category-5-question-8": {
+    "question": "Qual è la sura che non contiene la basmala?",
+    "options": ["la sura At-Tawba", "la sura Al-Anfal", "la sura Hud"]
+  },
+  "category-5-question-9": {
+    "question": "Qual è la sura in cui la basmala è menzionata due volte?",
+    "options": ["la sura An-Nahl", "la sura An-Naml", "la sura Al-Qasas"]
+  },
+  "category-5-question-10": {
+    "question": "Qual è la sura chiamata «la Salvatrice»?",
+    "options": ["la sura Ya-Sin", "la sura Al-Mulk", "la sura Al-Waqi'a"]
+  },
+  "category-5-question-11": {
+    "question": "In quale sura è menzionato il versetto dell'abluzione?",
+    "options": ["la sura Al-Ma'ida", "la sura Al-Baqara", "la sura Al-An'am"]
+  },
+  "category-5-question-12": {
+    "question": "Qual è la sura che contiene due prosternazioni?",
+    "options": ["la sura As-Sajda", "la sura Al-Hajj", "la sura Fussilat"]
+  },
+  "category-5-question-13": {
+    "question": "In quale mese e in quale notte è stato rivelato il Corano?",
+    "options": [
+      "nel mese di Ramadan, nella Notte del Destino",
+      "nel mese di Sha'ban, nella notte di metà mese",
+      "nel mese di Dhu al-Hijja, nel giorno di Arafa"
+    ]
+  },
+  "category-5-question-14": {
+    "question": "Quanti sono i juz' e gli ahzab del Nobile Corano?",
+    "options": ["20 juz' e 40 hizb", "30 juz' e 60 hizb", "40 juz' e 80 hizb"]
+  },
+  "category-5-question-15": {
+    "question": "Quanto è durata la rivelazione del Nobile Corano?",
+    "options": ["10 anni", "23 anni", "30 anni"]
+  },
+  "category-5-question-16": {
+    "question": "Chi è l'angelo incaricato della rivelazione del Corano?",
+    "options": [
+      "Jibril (Gabriele), la pace su di lui",
+      "Mika'il (Michele), la pace su di lui",
+      "Israfil, la pace su di lui"
+    ]
+  }
+}
